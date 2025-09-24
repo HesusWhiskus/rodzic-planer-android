@@ -194,3 +194,9 @@ node_modules/
 # Temporary folders
 tmp/
 temp/
+
+# Large files that shouldn't be in git
+*.msi
+*.zip
+gradle-*/
+OpenJDK*/
