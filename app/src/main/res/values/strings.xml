@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rodzic Planer</string>
+    
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_tasks">Zadania</string>
+    <string name="nav_calendar">Kalendarz</string>
+    <string name="nav_children">Dzieci</string>
+    <string name="nav_settings">Ustawienia</string>
+    
+    <!-- Child Management -->
+    <string name="child_profiles">Profile dzieci</string>
+    <string name="add_child">Dodaj dziecko</string>
+    <string name="edit_child">Edytuj dziecko</string>
+    <string name="child_name">Imię dziecka</string>
+    <string name="birth_date">Data urodzenia</string>
+    <string name="child_age">Wiek dziecka</string>
+    <string name="preferred_language">Preferowany język</string>
+    <string name="favorite_color">Ulubiony kolor</string>
+    <string name="select_child">Wybierz</string>
+    <string name="delete_child">Usuń dziecko</string>
+    <string name="confirm_delete_child">Czy na pewno chcesz usunąć %s? Ta operacja nie może być cofnięta.</string>
+    
+    <!-- Tasks -->
+    <string name="task_list">Lista zadań</string>
+    <string name="add_task">Dodaj zadanie</string>
+    <string name="edit_task">Edytuj zadanie</string>
+    <string name="task_title">Tytuł zadania</string>
+    <string name="task_description">Opis zadania</string>
+    <string name="task_category">Kategoria</string>
+    <string name="task_priority">Priorytet</string>
+    <string name="all_tasks">Wszystkie</string>
+    <string name="pending_tasks">Oczekujące</string>
+    <string name="completed_tasks">Wykonane</string>
+    
+    <!-- Calendar -->
+    <string name="calendar">Kalendarz</string>
+    <string name="add_note">Dodaj notatkę</string>
+    <string name="edit_note">Edytuj notatkę</string>
+    <string name="note_title">Tytuł notatki</string>
+    <string name="note_content">Treść notatki</string>
+    <string name="important_note">Ważne</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="welcome_message">Witaj w Rodzic Planer!</string>
+    <string name="welcome_subtitle">Zarządzaj harmonogramem swojego dziecka</string>
+    <string name="today_tasks">Dzisiejsze zadania</string>
+    <string name="no_tasks_today">Brak zadań na dziś</string>
+    <string name="add_tasks_to_start">Dodaj nowe zadania, aby rozpocząć</string>
+    <string name="quick_actions">Szybkie akcje</string>
+    
+    <!-- Settings -->
+    <string name="settings">Ustawienia</string>
+    <string name="notifications">Powiadomienia</string>
+    <string name="task_alarms">Alarmy zadań</string>
+    <string name="sounds">Dźwięki</string>
+    <string name="data">Dane</string>
+    <string name="export_data">Eksport danych</string>
+    <string name="import_data">Import danych</string>
+    <string name="sync">Synchronizacja</string>
+    <string name="security">Bezpieczeństwo</string>
+    <string name="authentication">Uwierzytelnianie</string>
+    <string name="encryption">Szyfrowanie</string>
+    <string name="app">Aplikacja</string>
+    <string name="language">Język</string>
+    <string name="theme">Motyw</string>
+    <string name="about">O aplikacji</string>
+    
+    <!-- Common -->
+    <string name="save">Zapisz</string>
+    <string name="cancel">Anuluj</string>
+    <string name="edit">Edytuj</string>
+    <string name="delete">Usuń</string>
+    <string name="back">Wstecz</string>
+    <string name="loading">Ładowanie...</string>
+    <string name="error">Błąd</string>
+    <string name="success">Sukces</string>
+    <string name="ok">OK</string>
+    <string name="yes">Tak</string>
+    <string name="no">Nie</string>
+    
+    <!-- Languages -->
+    <string name="language_polish">Polski</string>
+    <string name="language_english">English</string>
+    
+    <!-- Categories -->
+    <string name="category_meal">Posiłek</string>
+    <string name="category_sleep">Sen</string>
+    <string name="category_play">Zabawa</string>
+    <string name="category_learning">Nauka</string>
+    <string name="category_daily">Codzienne</string>
+    <string name="category_weekend">Weekendowe</string>
+    <string name="category_special">Specjalne</string>
+</resources>

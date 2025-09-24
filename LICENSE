@@ -1,0 +1,151 @@
+MIT License
+
+Copyright (c) 2024 Rodzic Planer
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Third-Party Licenses
+
+This project uses the following third-party libraries:
+
+### Android Jetpack
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 The Android Open Source Project
+- **URL**: https://developer.android.com/jetpack
+
+### Room Database
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 The Android Open Source Project
+- **URL**: https://developer.android.com/topic/libraries/architecture/room
+
+### SQLCipher
+- **License**: BSD 3-Clause License
+- **Copyright**: Copyright (c) 2008-2020, Zetetic LLC
+- **URL**: https://www.zetetic.net/sqlcipher/
+
+### Hilt
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 The Android Open Source Project
+- **URL**: https://developer.android.com/training/dependency-injection/hilt-android
+
+### WorkManager
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 The Android Open Source Project
+- **URL**: https://developer.android.com/topic/libraries/architecture/workmanager
+
+### DataStore
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 The Android Open Source Project
+- **URL**: https://developer.android.com/topic/libraries/architecture/datastore
+
+### Jetpack Compose
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 The Android Open Source Project
+- **URL**: https://developer.android.com/jetpack/compose
+
+### Material Design Components
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 The Android Open Source Project
+- **URL**: https://material.io/develop/android
+
+### Tink
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2018 Google LLC
+- **URL**: https://github.com/google/tink
+
+### Gson
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2008 Google Inc.
+- **URL**: https://github.com/google/gson
+
+### OkHttp
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2019 Square, Inc.
+- **URL**: https://square.github.io/okhttp/
+
+### Retrofit
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2013 Square, Inc.
+- **URL**: https://square.github.io/retrofit/
+
+### Coroutines
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 JetBrains s.r.o.
+- **URL**: https://github.com/Kotlin/kotlinx.coroutines
+
+### JUnit
+- **License**: Eclipse Public License 2.0
+- **Copyright**: Copyright 2020 JUnit Team
+- **URL**: https://junit.org/junit5/
+
+### Mockito
+- **License**: MIT License
+- **Copyright**: Copyright 2007 Mockito contributors
+- **URL**: https://github.com/mockito/mockito
+
+### Espresso
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 The Android Open Source Project
+- **URL**: https://developer.android.com/training/testing/espresso
+
+### Truth
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2016 Google Inc.
+- **URL**: https://github.com/google/truth
+
+### Turbine
+- **License**: Apache License 2.0
+- **Copyright**: Copyright 2020 Cash App
+- **URL**: https://github.com/cashapp/turbine
+
+---
+
+## Privacy Notice
+
+This software is designed to handle sensitive personal data of children. By using this software, you acknowledge and agree that:
+
+1. **Data Protection**: All data is encrypted and stored locally on the device
+2. **No Data Collection**: We do not collect, store, or transmit personal data to external servers
+3. **GDPR Compliance**: The software is designed to comply with GDPR requirements
+4. **COPPA Compliance**: The software is designed to comply with COPPA requirements for children's data
+5. **Your Responsibility**: You are responsible for ensuring compliance with applicable data protection laws
+
+## Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Contact
+
+For questions about this license or the software, please contact:
+
+- **Email**: legal@rodzicplaner.pl
+- **Website**: https://rodzicplaner.pl
+- **GitHub**: https://github.com/username/rodzic-planer
+
+---
+
+**Last updated**: January 1, 2024
